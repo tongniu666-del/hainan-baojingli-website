@@ -1,8 +1,9 @@
+
 import React from 'react'
 import ReactDOM from 'react-dom/client'
 import './style.css'
 
-function App() {
+function App(){
   return (
     <div>
       <section className="hero">
@@ -14,18 +15,29 @@ function App() {
       </section>
 
       <section className="section">
-        <h3>日本品牌授权</h3>
+        <h3>主营业务</h3>
         <div className="grid">
           <div className="card">
-            <h4>ニビシ醤油株式会社</h4>
-            <p>1919年创立于日本九州福冈，日本百年酱油企业之一。</p>
+            <h4>大宗化工贸易</h4>
+            <p>乙二醇（MEG）</p>
+            <p>精对苯二甲酸（PTA）</p>
+            <p>国际供应链合作</p>
           </div>
 
           <div className="card">
-            <h4>金芳酱油酿造元</h4>
-            <p>采用两年天然熟成工艺，符合JAS与HACCP标准。</p>
+            <h4>日本调味品品牌授权</h4>
+            <p>ニビシ醤油株式会社</p>
+            <p>金芳酱油酿造元</p>
           </div>
         </div>
+      </section>
+
+      <section className="section dark">
+        <h3>董事长致辞</h3>
+        <p className="msg">
+          “贸易，不仅是商品的流通，更是文化、信任与价值的传递。”
+        </p>
+        <p className="sign">董事长 赵力宾</p>
       </section>
     </div>
   )
